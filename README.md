@@ -2,7 +2,6 @@
 
 A classic 3-reel pixel-art slot machine built in Unity featuring weighted RNG outcomes, curve-driven cyclic reel animations, procedural WebGL-safe retro audio, and risk-reward bonus mechanics.
 
----
 
 ## Game Overview
 
